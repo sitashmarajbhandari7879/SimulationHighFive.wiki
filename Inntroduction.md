@@ -10,5 +10,9 @@ SimulationHighFive is a project centered around analyzing the present state of t
 | Alias | Street|
 |----------------|-------------|
 |A|Leipziger Straße(Nord) |
-|A|Leipziger Straße(Nord) |
+|B|Leipziger Straße(Süd) |
+|C|Erich-Weinert Straße|
+|A|Am Fuchberg|
+
+* 
 
