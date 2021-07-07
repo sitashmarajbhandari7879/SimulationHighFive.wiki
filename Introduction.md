@@ -32,8 +32,3 @@ The progress and the cost of the project were automatically tracked using macros
 
 
 
-
-###  Modeling Tools and Technologies
-
-#### Anylogic
-For simulating the 
